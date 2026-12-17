@@ -88,7 +88,7 @@ extend.
 
 ### NestJS Layers Diagram
 
-> **\[INSERT IMAGE HERE -- NestJS Layers / Architecture Diagram\]**
+![NestJS Layers](https://miro.medium.com/v2/resize:fit:1100/format:webp/1*DPQb4MiOBOPkZvbDcnUhHA.png)
 
 ## 1.3 Request Lifecycle and the Purpose of Each Layer
 
